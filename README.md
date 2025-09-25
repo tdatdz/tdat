@@ -1,21 +1,21 @@
-# HaToKi-V4
-Install HaToki V4 In Win,Unbutu,Linux
+#/PreateDdos
+Install PreateDdos In Win,Unbutu,Linux
 
-git clone https://github.com/tdd2003/HaToKi-V4/
+git clone https://github.com/tdatdz/tdat/
 
-cd HaToki-V4
+cd tdat
 
 python setup.py
 
-python HaToKi.py
+python a.py
 
 
 Install In Termux (Android)
 
-git clone https://github.com/tdd2003/HaToKi-V4.git
+git clone https://github.com/tdatdz/tdat/
 
-cd HaToki-V4
+cd tdat
 
 python setup.py
 
-python HaToKi.py
+python a.py
